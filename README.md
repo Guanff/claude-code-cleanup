@@ -25,7 +25,7 @@ rollback.
 
 ```bash
 # Install the skill
-git clone https://github.com/YOUR_USERNAME/claude-code-cleanup.git ~/.claude/skills/cleanup
+git clone https://github.com/Guanff/claude-code-cleanup.git ~/.claude/skills/cleanup
 ```
 
 Then in Claude Code, simply say:
@@ -105,11 +105,11 @@ without the continuous learning loop.
 
 ```bash
 # Clone to user skills (available in all projects)
-git clone https://github.com/YOUR_USERNAME/claude-code-cleanup.git \
+git clone https://github.com/Guanff/claude-code-cleanup.git \
   ~/.claude/skills/cleanup
 
 # Or clone to project skills (project-specific)
-git clone https://github.com/YOUR_USERNAME/claude-code-cleanup.git \
+git clone https://github.com/Guanff/claude-code-cleanup.git \
   .claude/skills/cleanup
 ```
 
